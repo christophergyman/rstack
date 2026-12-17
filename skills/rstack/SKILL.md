@@ -1,6 +1,7 @@
 ---
 name: rstack
 description: Coordinate a human-led software project when the user invokes rstack or explicitly requests a swarm. Manage dependencies, delegation, integration and standups. Leave routine coding to the current agent.
+license: MIT
 ---
 
 # rstack | Orchestrator

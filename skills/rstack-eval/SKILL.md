@@ -1,6 +1,7 @@
 ---
 name: rstack-eval
 description: Evaluate rstack when asked to compare model choices, delegation strategies or skill changes against a baseline. Use recorded runs or a controlled replay. Follow local test conventions for product checks.
+license: MIT
 ---
 
 # rstack | Evaluation

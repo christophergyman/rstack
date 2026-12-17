@@ -1,6 +1,7 @@
 ---
 name: rstack-tribunal
 description: Run an independent, evidence-led review when the user requests Tribunal or rstack assigns a high-risk change for review. Review a diff, PR or stack for defects, missing proof and removable code. Return a verdict without editing or publishing.
+license: MIT
 ---
 
 # rstack | Tribunal

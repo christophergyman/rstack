@@ -1,6 +1,7 @@
 ---
 name: rstack-council
 description: Lead design discovery for changes that span multiple components or convene an independent OpenAI and Claude discussion for a consequential tradeoff. Trace affected paths, compare alternatives and draft an ADR when needed. Stay in design mode.
+license: MIT
 ---
 
 # rstack | Council

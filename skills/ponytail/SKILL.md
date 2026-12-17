@@ -1,6 +1,7 @@
 ---
 name: ponytail
 description: Lazy senior dev mode. Solve the task with the smallest complete change. Use when the user invokes /ponytail or asks for ponytail mode.
+license: MIT
 ---
 
 # Ponytail, lazy senior dev mode
